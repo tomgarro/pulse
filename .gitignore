@@ -1,0 +1,16 @@
+# Claves del firmware (se copian desde secrets.h.example)
+firmware/pulse/secrets.h
+
+# Worker
+worker/node_modules/
+worker/.wrangler/
+worker/.dev.vars
+
+# PlatformIO / Arduino
+.pio/
+build/
+
+# Basura de Windows y Python
+Thumbs.db
+desktop.ini
+__pycache__/
