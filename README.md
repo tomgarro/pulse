@@ -1,10 +1,10 @@
 # Pulse
 
-Matriz de LEDs direccionables (WS2812) detrás de impresiones 3D translúcidas, con un ESP32-C3 Super Mini. Funciona como vúmetro, como "pantalla" audiorítmica o muestra motivos que mandás desde el celu. Una OLED de 0,96" muestra el modo y el estado.
+Matriz de LEDs direccionables (WS2812) detrás de impresiones 3D translúcidas, con un ESP32-C3 Super Mini. Funciona como vúmetro, como "pantalla" audiorítmica o muestra motivos que mandás desde el celu. Además es un asistente de voz: mantenés apretada la perilla, le hablás y te contesta por un parlantito (y te deja el texto en el celu).
 
 ## Estado
 
-Versión **0.1**: solo la estructura y los docs base. Todavía no hay firmware.
+Versión **0.3**: forma, energía, audio y asistente definidos en `docs/`. Todavía no hay firmware.
 
 ## Mapa del repo
 
